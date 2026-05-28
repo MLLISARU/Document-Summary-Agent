@@ -1,0 +1,25 @@
+# Environment and secrets
+.env
+.env.local
+*.pem
+
+# Python
+backend/venv/
+backend/__pycache__/
+**/__pycache__/
+*.py[cod]
+.Python
+*.egg-info/
+.eggs/
+
+# Node / frontend build
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
